@@ -2,23 +2,195 @@
   "recipes": [
     {
       "id": "reis-tofu-asiatisch",
-      "title": "Reis mit Tofu und asiatischem Gemüse",
-      "carbs": ["Reis"],
-      "proteins": ["Tofu"],
-      "vegetables": ["Asiatisches Gemüse"],
-      "description": "Ein einfaches asiatisches Reisgericht mit Tofu und Gemüse.",
-      "file": "recipes/reis-tofu-asiatisch.txt",
-      "fileType": "txt"
+      "title": "Asiatische Reispfanne mit Tofu",
+      "carbs": [
+        "Reis"
+      ],
+      "proteins": [
+        "Tofu"
+      ],
+      "vegetables": [
+        "Asiatisches Gemüse",
+        "Brokkoli",
+        "Karotten",
+        "Paprika"
+      ],
+      "description": "Würzig, knackig und ideal für Gemüsereste.",
+      "file": "recipes/reis-tofu-asiatisch.pdf",
+      "fileType": "pdf"
     },
     {
-      "id": "nudeln-haehnchen-brokkoli",
-      "title": "Nudeln mit Hähnchen und Brokkoli",
-      "carbs": ["Nudeln"],
-      "proteins": ["Hähnchen"],
-      "vegetables": ["Brokkoli"],
-      "description": "Ein unkompliziertes Nudelgericht mit Hähnchen und Brokkoli.",
-      "file": "recipes/nudeln-haehnchen-brokkoli.txt",
-      "fileType": "txt"
+      "id": "quinoa-feta-mediterran",
+      "title": "Mediterrane Quinoa-Pfanne",
+      "carbs": [
+        "Quinoa"
+      ],
+      "proteins": [
+        "Feta",
+        "Mozzarella",
+        "Halloumi"
+      ],
+      "vegetables": [
+        "Zucchini",
+        "Tomaten",
+        "Paprika"
+      ],
+      "description": "Sonniges Pfannengericht, warm oder kalt.",
+      "file": "recipes/quinoa-feta-mediterran.pdf",
+      "fileType": "pdf"
+    },
+    {
+      "id": "nudeln-frischkaese-gemuese",
+      "title": "Cremige Gemüse-Nudeln",
+      "carbs": [
+        "Glutenfreie Nudeln"
+      ],
+      "proteins": [
+        "Frischkäse",
+        "Ricotta"
+      ],
+      "vegetables": [
+        "Brokkoli",
+        "Spinat",
+        "Erbsen",
+        "Zucchini"
+      ],
+      "description": "Cremig und unkompliziert aus einem Topf und einer Pfanne.",
+      "file": "recipes/nudeln-frischkaese-gemuese.pdf",
+      "fileType": "pdf"
+    },
+    {
+      "id": "kartoffeln-kraeuterquark",
+      "title": "Ofenkartoffeln mit Kräuterquark",
+      "carbs": [
+        "Kartoffeln"
+      ],
+      "proteins": [
+        "Quark",
+        "Skyr",
+        "Griechischer Joghurt"
+      ],
+      "vegetables": [
+        "Gurke",
+        "Karotten"
+      ],
+      "description": "Knusprige Kartoffeln mit frischem Dip.",
+      "file": "recipes/kartoffeln-kraeuterquark.pdf",
+      "fileType": "pdf"
+    },
+    {
+      "id": "reis-bohnen-mexikanisch",
+      "title": "Mexikanische Reis-Bohnen-Pfanne",
+      "carbs": [
+        "Reis"
+      ],
+      "proteins": [
+        "Kidneybohnen",
+        "Schwarze Bohnen",
+        "Kichererbsen"
+      ],
+      "vegetables": [
+        "Paprika",
+        "Mais"
+      ],
+      "description": "Herzhaft, bunt und gut aus Vorräten machbar.",
+      "file": "recipes/reis-bohnen-mexikanisch.pdf",
+      "fileType": "pdf"
+    },
+    {
+      "id": "kartoffel-ei-frittata",
+      "title": "Kartoffel-Gemüse-Frittata",
+      "carbs": [
+        "Kartoffeln"
+      ],
+      "proteins": [
+        "Eier"
+      ],
+      "vegetables": [
+        "Spinat",
+        "Zucchini",
+        "Pilze",
+        "Paprika"
+      ],
+      "description": "Perfekt, wenn gekochte Kartoffeln übrig sind.",
+      "file": "recipes/kartoffel-ei-frittata.pdf",
+      "fileType": "pdf"
+    },
+    {
+      "id": "wraps-haehnchen",
+      "title": "Glutenfreie Wraps mit Hähnchen",
+      "carbs": [
+        "Glutenfreie Wraps"
+      ],
+      "proteins": [
+        "Hähnchen",
+        "Tofu",
+        "Halloumi"
+      ],
+      "vegetables": [
+        "Salat",
+        "Tomaten",
+        "Gurke"
+      ],
+      "description": "Schnell gefüllt, gerollt und gegessen.",
+      "file": "recipes/wraps-haehnchen.pdf",
+      "fileType": "pdf"
+    },
+    {
+      "id": "quinoa-kichererbsen-bowl",
+      "title": "Quinoa-Bowl mit Kichererbsen",
+      "carbs": [
+        "Quinoa"
+      ],
+      "proteins": [
+        "Kichererbsen"
+      ],
+      "vegetables": [
+        "Gurke",
+        "Karotten",
+        "Salat",
+        "Ofengemüse"
+      ],
+      "description": "Frisch, bunt und gut zum Vorbereiten.",
+      "file": "recipes/quinoa-kichererbsen-bowl.pdf",
+      "fileType": "pdf"
+    },
+    {
+      "id": "nudeln-linsen-bolognese",
+      "title": "Glutenfreie Pasta mit Linsen-Bolognese",
+      "carbs": [
+        "Glutenfreie Nudeln"
+      ],
+      "proteins": [
+        "Rote Linsen"
+      ],
+      "vegetables": [
+        "Karotten",
+        "Tomaten",
+        "Zucchini",
+        "Pilze"
+      ],
+      "description": "Eine unkomplizierte, sättigende Tomatensoße.",
+      "file": "recipes/nudeln-linsen-bolognese.pdf",
+      "fileType": "pdf"
+    },
+    {
+      "id": "reis-ei-gebraten",
+      "title": "Gebratener Reis mit Ei",
+      "carbs": [
+        "Reis"
+      ],
+      "proteins": [
+        "Eier"
+      ],
+      "vegetables": [
+        "Erbsen",
+        "Karotten",
+        "Frühlingszwiebeln"
+      ],
+      "description": "Der Klassiker für schnelle Resteküche.",
+      "file": "recipes/reis-ei-gebraten.pdf",
+      "fileType": "pdf"
     }
   ]
 }
