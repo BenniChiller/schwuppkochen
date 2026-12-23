@@ -1,0 +1,137 @@
+:root {
+  --background: #f8faf5;
+  --surface: #ffffff;
+  --surface-soft: #eef4e8;
+  --primary: #557b5b;
+  --primary-dark: #365940;
+  --text: #263229;
+  --muted: #68766b;
+  --border: #dce6d5;
+  --danger: #9b3d32;
+  --shadow: 0 12px 35px rgba(53, 78, 58, 0.10);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  background:
+	radial-gradient(circle at top right, rgba(183, 205, 167, 0.35), transparent 28rem),
+	var(--background);
+}
+
+button { font: inherit; }
+
+.app-shell {
+  width: min(980px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 48px 0 64px;
+}
+
+.hero { text-align: center; margin-bottom: 28px; }
+.eyebrow {
+  margin: 0 0 8px;
+  color: var(--primary);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.hero h1 { margin: 0; font-size: clamp(2.2rem, 7vw, 4.1rem); line-height: 1.05; }
+.subtitle { max-width: 620px; margin: 16px auto 0; color: var(--muted); font-size: 1.08rem; line-height: 1.6; }
+
+.progress { margin: 28px 0 24px; }
+.progress ol { display: grid; grid-template-columns: repeat(3, 1fr); list-style: none; margin: 0; padding: 0; }
+.progress-step { display: flex; align-items: center; gap: 9px; justify-content: center; color: var(--muted); font-size: 0.92rem; }
+.progress-step span {
+  display: grid; width: 34px; height: 34px; place-items: center;
+  border: 1px solid var(--border); border-radius: 50%; background: var(--surface);
+}
+.progress-step.is-current { color: var(--primary-dark); font-weight: 700; }
+.progress-step.is-current span { border-color: var(--primary); background: var(--primary); color: white; }
+.progress-step.is-complete span { border-color: #93af92; background: #dfead7; color: var(--primary-dark); }
+
+.selection-summary {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
+  margin: 0 auto 18px; min-height: 38px;
+}
+.selection-tag { border-radius: 999px; background: var(--surface-soft); color: var(--primary-dark); padding: 8px 13px; font-size: 0.92rem; }
+
+.app-content {
+  min-height: 260px;
+  border: 1px solid rgba(220, 230, 213, 0.85);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: var(--shadow);
+  padding: clamp(22px, 5vw, 42px);
+}
+.step-heading { margin: 0 0 6px; text-align: center; font-size: clamp(1.5rem, 4vw, 2.15rem); }
+.step-note { margin: 0 0 24px; text-align: center; color: var(--muted); }
+.option-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+.option-button {
+  min-height: 68px; border: 1px solid var(--border); border-radius: 16px;
+  background: var(--surface); color: var(--text); cursor: pointer;
+  font-size: 1.08rem; font-weight: 700; transition: transform 150ms ease, border-color 150ms ease, background 150ms ease;
+}
+.option-button:hover { transform: translateY(-2px); border-color: #94ad91; background: #f6f9f2; }
+.option-button:active { transform: translateY(0); }
+.option-button:focus-visible, .button:focus-visible, .icon-button:focus-visible, .recipe-link:focus-visible {
+  outline: 3px solid #a9c28f; outline-offset: 3px;
+}
+
+.actions { display: flex; justify-content: center; gap: 10px; margin-top: 18px; }
+.button, .recipe-link {
+  min-height: 48px; display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 12px; padding: 11px 18px; text-decoration: none; cursor: pointer; font-weight: 700;
+}
+.button-secondary { border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+.button-quiet { border: 0; background: transparent; color: var(--muted); }
+.button-primary, .recipe-link { border: 1px solid var(--primary); background: var(--primary); color: white; }
+.button-primary:hover, .recipe-link:hover { background: var(--primary-dark); }
+
+.results-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+.results-heading h2 { margin: 0; font-size: clamp(1.5rem, 4vw, 2.1rem); }
+.recipe-count { color: var(--muted); white-space: nowrap; }
+.recipe-list { display: grid; gap: 14px; }
+.recipe-card { border: 1px solid var(--border); border-radius: 18px; background: var(--surface); padding: 20px; }
+.recipe-card h3 { margin: 0 0 8px; font-size: 1.25rem; }
+.recipe-description { margin: 0 0 14px; color: var(--muted); line-height: 1.55; }
+.category-list { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 16px; }
+.category-list span { border-radius: 999px; background: var(--surface-soft); padding: 6px 10px; color: var(--primary-dark); font-size: 0.88rem; }
+.recipe-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.message { text-align: center; max-width: 620px; margin: 40px auto; }
+.message h2 { margin: 0 0 8px; }
+.message p { color: var(--muted); line-height: 1.55; }
+.loading { text-align: center; color: var(--muted); }
+.error { color: var(--danger); }
+
+.recipe-dialog { width: min(900px, calc(100% - 24px)); max-height: 88vh; border: 0; border-radius: 20px; padding: 0; box-shadow: 0 24px 80px rgba(20, 37, 24, 0.28); }
+.recipe-dialog::backdrop { background: rgba(38, 50, 41, 0.48); }
+.dialog-header { display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 2; border-bottom: 1px solid var(--border); background: var(--surface); padding: 14px 18px; }
+.dialog-header h2 { margin: 0; font-size: 1.2rem; }
+.icon-button { width: 44px; height: 44px; border: 1px solid var(--border); border-radius: 50%; background: var(--surface); cursor: pointer; font-size: 1.6rem; line-height: 1; }
+.dialog-content { padding: 18px; }
+.txt-content { white-space: pre-wrap; line-height: 1.65; }
+.pdf-frame { width: 100%; height: 72vh; border: 1px solid var(--border); border-radius: 10px; }
+.dialog-actions { display: flex; justify-content: flex-end; margin-bottom: 12px; }
+
+[hidden] { display: none !important; }
+
+@media (max-width: 600px) {
+  .app-shell { width: min(100% - 20px, 980px); padding-top: 28px; }
+  .progress-step { flex-direction: column; gap: 5px; text-align: center; }
+  .progress-step strong { font-size: 0.78rem; }
+  .app-content { border-radius: 18px; }
+  .option-grid { grid-template-columns: 1fr; }
+  .option-button { min-height: 60px; }
+  .results-heading { align-items: flex-start; flex-direction: column; }
+  .actions { align-items: stretch; flex-direction: column; }
+  .button { width: 100%; }
+  .recipe-actions { flex-direction: column; }
+  .recipe-link { width: 100%; }
+}

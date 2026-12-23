@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#edf4e8">
+  <title>Was kochen wir heute?</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="app-shell">
+	<header class="hero">
+	  <p class="eyebrow">Dein persönliches Kochbuch</p>
+	  <h1>Was kochen wir heute?</h1>
+	  <p class="subtitle">Wähle einfach aus, welche Zutaten du zu Hause hast, und finde ein passendes Rezept.</p>
+	</header>
+
+	<nav class="progress" aria-label="Fortschritt">
+	  <ol>
+		<li class="progress-step is-current" data-progress="1"><span>1</span><strong>Kohlenhydrate</strong></li>
+		<li class="progress-step" data-progress="2"><span>2</span><strong>Protein</strong></li>
+		<li class="progress-step" data-progress="3"><span>3</span><strong>Gemüse</strong></li>
+	  </ol>
+	</nav>
+
+	<section id="selection-summary" class="selection-summary" aria-label="Bisherige Auswahl" hidden></section>
+
+	<section id="app" class="app-content" aria-live="polite">
+	  <p class="loading">Rezepte werden geladen…</p>
+	</section>
+
+	<div class="actions">
+	  <button id="back-button" class="button button-secondary" type="button" hidden>Zurück</button>
+	  <button id="restart-button" class="button button-quiet" type="button" hidden>Neu starten</button>
+	</div>
+  </main>
+
+  <dialog id="recipe-dialog" class="recipe-dialog">
+	<div class="dialog-header">
+	  <h2 id="dialog-title">Rezept</h2>
+	  <button id="close-dialog" class="icon-button" type="button" aria-label="Rezept schließen">×</button>
+	</div>
+	<div id="dialog-content" class="dialog-content"></div>
+  </dialog>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

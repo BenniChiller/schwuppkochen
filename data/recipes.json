@@ -1,0 +1,24 @@
+{
+  "recipes": [
+    {
+      "id": "reis-tofu-asiatisch",
+      "title": "Reis mit Tofu und asiatischem Gemüse",
+      "carbs": ["Reis"],
+      "proteins": ["Tofu"],
+      "vegetables": ["Asiatisches Gemüse"],
+      "description": "Ein einfaches asiatisches Reisgericht mit Tofu und Gemüse.",
+      "file": "recipes/reis-tofu-asiatisch.txt",
+      "fileType": "txt"
+    },
+    {
+      "id": "nudeln-haehnchen-brokkoli",
+      "title": "Nudeln mit Hähnchen und Brokkoli",
+      "carbs": ["Nudeln"],
+      "proteins": ["Hähnchen"],
+      "vegetables": ["Brokkoli"],
+      "description": "Ein unkompliziertes Nudelgericht mit Hähnchen und Brokkoli.",
+      "file": "recipes/nudeln-haehnchen-brokkoli.txt",
+      "fileType": "txt"
+    }
+  ]
+}
